@@ -1,0 +1,895 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s;
+}
+header {
+    position: fixed;
+    top:0;left:0;right:0;
+    background: #fff;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    z-index: 1000;
+    box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+}
+.navbar a{
+      text-decoration: none;
+      padding: 10px;
+       color: rgb(137, 130, 130);
+       font-size:2.5erm ;
+}
+.icons a{
+    padding: 10px;
+     text-decoration: none;
+      color: rgb(63, 61, 61);
+      font-size:3erm ;
+}
+.logo{
+    font-size:5erm ;
+     text-decoration: none;
+      color: rgb(63, 61, 61);
+
+}
+.navbar a:hover{
+    color: rgb(235, 124, 228);
+}
+.icons a:hover{
+    color: rgb(235, 124, 228);
+}
+section{
+padding:7rem 9%;
+}
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(eman2.png)no-repeat;
+    background-size: cover;
+}
+.content h4{
+font-size: 6rem;
+color: #3a405a;
+}
+.content p{
+    
+   font-family: 'Georgia', 'Times New Roman', serif; /* تغيير نوع الخط إلى Serifs ليعطي فخامة */
+    font-weight: 300;       /* جعل الخط رفيعاً جداً (Light) */
+    color: rgba(0, 0, 0, 0.7); /* لون أسود شفاف قليلاً ليكون ناعماً */
+    font-size: 1.1rem;      /* حجم مناسب ومقروء */
+    line-height: 1.9;       /* زيادة التباعد بين الأسطر لتصبح الفقرة "مهواة" وأنيقة */
+    
+    /* --- تنسيق الكتلة لجعلها متوازنة --- */
+    max-width: 550px;       /* تحديد عرض الفقرة لتظهر كعمود أنيق */
+    margin-bottom: 30px;    /* مسافة تحت الفقرة */
+    text-align: left;       /* محاذاة لليسار */
+    /* تأثير انتقالي ناعم */
+    transition: 0.3s ease;
+
+}
+.btn{
+    display: inline-block;
+    border-radius: 2rem;
+    background:#faedcd;
+    padding: .9rem 3.5rem;
+    color: #3a405a;
+    font-size: 1.7rem;
+}
+.btn:hover{
+    background:#9a8c98 ;
+}
+.heading{
+    background:#f5ebe0 ;
+    padding: 1rem;
+    margin: 2rem 0;
+    text-align: center;
+    font-size: 4rem;
+    
+}
+.about{
+    background: white;
+    padding-top: 20px;
+}
+
+.contact h3{
+    color: black;
+}
+.contact p{
+    color: black;
+}
+.about .row{
+    display:flex;
+    align-items: center;
+    gap:2rem;
+    flex-wrap: nowrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+.about .row .video-container{
+    flex:1 1 40rem;
+    position:relative; 
+     box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+     overflow: hidden;
+   
+}
+.about .row .video-container video{
+    width: 100%;
+  display: block;
+
+  
+   
+}
+
+.about .row .contact{
+    flex:1 1 40rem;
+
+}
+.about .row .video-container h3{
+    position: absolute; /*يخرج من الترتيب الطبيعي  ونحدد مكانبه باستخدام top left وغيره*/
+    top:50%; transform: translateY(-50%);
+    font-size: 2rem;
+    color: #333;
+    background: #fff;
+    width:100%;
+    padding: 1rem 2rem;
+    text-align: center;
+    mix-blend-mode:screen ;
+}
+.about .row .contact h3{
+    font-size: 3rem;
+    color: #333;
+}
+.about .row .contact p{
+    font-size: 1.5rem;
+    color: #999;
+    padding: 5rem 0;
+    padding-top:1rem;
+    line-height: 1.5;
+}
+.about .row .contact .btn{
+      display: inline-block;
+    border-radius: 2rem;
+    background:#faedcd;
+    padding: .9rem 3.5rem;
+    color: #3a405a;
+    font-size: 1.7rem;
+}
+
+.about .row .contact .btn:hover{
+     background:#9a8c98 ;
+}
+
+
+.products .box-cotainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap:2rem;
+    justify-content: center;/* المسؤول عن جعل المنتجات بالوسط وتوزيع الفراغات بالتساوي */
+   
+}
+.products .heading {
+    color:aqua
+}
+.products .heading span{
+    color: black;
+}
+
+.products .box-cotainer .box{
+    flex:1 1 10rem;
+    max-width: 350px;/* يمنع الصندوق من التمدد بشكل مبالغ فيه ويترك مسافات متوازنة */
+    box-shadow:0.5rem 0.5rem rgba(0,0,0,.1) ;
+    border-radius: 1.5rem;
+    padding: 1rem;
+  position: relative;
+}
+.products .box-cotainer .box .image img{
+      width:300px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+   
+}
+
+.products .box-cotainer .box .discount{
+    position: absolute;/*تحديد مكان العنصر*/
+    top:3rem; left:1rem ;/*رجوووووووع ضروري*/
+    padding: .7rem 1rem;
+    font-size:2rem;
+    color:red;
+    background: rgba(255,51,153,.05);
+    z-index:10 ;
+    border-radius: 0.5rem;
+}
+.products .box-cotainer .box .image {
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    overflow: hidden;
+   
+}
+.products .box-cotainer .box .image img{
+    border-radius: 0.5rem;
+}
+.products .box-cotainer .box:hover .image img{
+transform: scale(1.1);/*يستخدم لتكبير عن العنصر عن شكله الطبيع*/
+}
+
+.products .box-cotainer .box .image .icons{
+    
+   position: absolute;
+   bottom: -7; left:0; right:0;
+   display: flex;
+   justify-content: center;
+}
+
+.products .box-cotainer .box:hover .image .icons{
+    bottom:0;
+}
+.products .box-cotainer .box .image .icons a{
+    height: 5rem;
+    line-height: 5rem ;
+    font-size:1.5rem;
+    color: #999;
+    background: #333;
+  width: 50%;
+ padding: 8px 16px;
+}
+
+.products .box-cotainer .box .image .icons :hover{
+    background: #3a405a;
+}
+.products .box-cotainer .box .image .icons .fa-shopping-cart{
+    border-left:.1rem solid #fff7 ;
+     border-right:.1rem solid #fff7 ;
+     width: 100%;
+}
+.products .box-cotainer .box .content{
+    padding: 2rem;
+    text-align: center;
+}
+
+.products .box-cotainer .box .content h3{
+    font-size: 2rem;
+    color: #333;
+}
+.products .box-cotainer .box .content .price{
+    font-size: 2rem;
+    color:red;
+    font-weight: bolder;
+    padding-top:1rem;
+}
+.products .box-cotainer .box .content .price span{
+    font-size: 1.5rem;
+    color:#333;
+    font-weight: lighter;
+    padding-top:1rem;
+    text-decoration: line-through;
+}
+/* =========================
+   REVIEW SECTION
+========================= */
+
+.review {
+    background: #fff;
+    padding: 5rem 9%;
+}
+
+.review .heading {
+    background: #f5ebe0;
+    color: #333;
+    padding: 1rem;
+    margin: 2rem 0 4rem;
+    text-align: center;
+    font-size: 3.5rem;
+}
+
+.review .heading span {
+    color: #9a8c98;
+}
+
+/* cards container */
+
+.review .box-conta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/* review card */
+
+.review .box-conta .box {
+    background: #fff;
+    border: .1rem solid #eee;
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.08);
+    border-radius: 1.2rem;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.review .box-conta .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.12);
+}
+
+/* stars */
+
+.review .box-conta .box .stars {
+    margin-bottom: 1rem;
+}
+
+.review .box-conta .box .stars i {
+    color: #d4af37;
+    font-size: 1.5rem;
+}
+
+/* review text */
+
+.review .box-conta .box p {
+    color: #777;
+    font-size: 1.3rem;
+    line-height: 1.7;
+    padding: 1rem 0;
+    margin: 0;
+}
+
+/* user */
+
+.review .box-conta .box .user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1.5rem;
+}
+
+.review .box-conta .box .user img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0;
+}
+
+.review .box-conta .box .user-info h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: .3rem;
+}
+
+.review .box-conta .box .user-info span {
+    font-size: 1.2rem;
+    color: #999;
+}
+
+/* quote icon */
+
+.review .box-conta .box .fa-quote-right {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    font-size: 3.5rem;
+    color: #f5ebe0;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .review .box-conta {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .review {
+        padding: 4rem 5%;
+    }
+
+    .review .heading {
+        font-size: 2.8rem;
+    }
+
+    .review .box-conta {
+        grid-template-columns: 1fr;
+    }
+
+    .review .box-conta .box {
+        padding: 2rem;
+    }
+
+}
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    background: #fff;
+    padding: 7rem 9%;
+}
+
+.contact-section .heading {
+    color: #333;
+}
+
+.contact-section .heading span {
+    color: #9a8c98;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    align-items: stretch;
+}
+
+/* Contact information */
+
+.contact-info {
+    flex: 1 1 35rem;
+    padding: 3rem;
+    background: #f5ebe0;
+    border-radius: 1.5rem;
+}
+
+.contact-info h3 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info > p {
+    font-size: 1.5rem;
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.info-item i {
+    width: 5rem;
+    height: 5rem;
+    line-height: 5rem;
+    text-align: center;
+    font-size: 2rem;
+    color: #3a405a;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.info-item h4 {
+    font-size: 1.7rem;
+    color: #333;
+    margin-bottom: .5rem;
+}
+
+.info-item p {
+    font-size: 1.4rem;
+    color: #777;
+}
+
+/* Contact form */
+
+.contact-form {
+    flex: 1 1 40rem;
+    padding: 3rem;
+    background: #fff;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    border-radius: 1.5rem;
+}
+
+.contact-form .box {
+    width: 100%;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: .1rem solid #ddd;
+    border-radius: .8rem;
+    font-size: 1.5rem;
+    font-family: inherit;
+    text-transform: none;
+    color: #333;
+    background: #fafafa;
+}
+
+.contact-form .box:focus {
+    border-color: #9a8c98;
+    background: #fff;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 15rem;
+}
+
+.contact-form .btn {
+    border: none;
+    cursor: pointer;
+    background: #faedcd;
+    color: #3a405a;
+}
+
+.contact-form .btn:hover {
+    background: #9a8c98;
+    color: #fff;
+}
+
+
+/* =========================
+   REVIEW SECTION IMPROVEMENTS
+========================= */
+
+.review {
+    background: #fff;
+}
+
+.review .heading {
+    color: #333;
+}
+
+.review .heading span {
+    color: #9a8c98;
+}
+
+.review .box-conta .box {
+    background: #fff;
+    transition: .3s;
+}
+
+.review .box-conta .box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.12);
+}
+
+.review .box-conta .box .stars i {
+    color: #d4af37;
+}
+
+.review .box-conta .box .user-info h3 {
+    text-transform: capitalize;
+}
+
+.review .box-conta .box .fa-quote-right {
+    color: #f5ebe0;
+}
+
+
+/* =========================
+   MOBILE CONTACT
+========================= */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 2rem;
+    }
+
+    .contact-info h3 {
+        font-size: 2.5rem;
+    }
+
+    .contact-form .box {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .contact-section {
+        padding: 5rem 5%;
+    }
+
+    .contact-info {
+        padding: 2rem;
+    }
+
+    .contact-info h3 {
+        font-size: 2.2rem;
+    }
+
+    .info-item i {
+        width: 4rem;
+        height: 4rem;
+        line-height: 4rem;
+        font-size: 1.6rem;
+    }
+}
+@media(max-width:450px){
+    .heading{
+        font-size:3rem ;
+    }
+}
+/* =================================
+   BEYOND JEWELS
+   LUXURY COLOR THEME
+================================= */
+
+/* Main colors
+   Ivory      #fffaf5
+   Champagne  #f3e5d0
+   Rose Gold  #b78b7a
+   Gold       #c9a45c
+   Dark Brown #3d3532
+   Soft Gray  #8b817c
+*/
+
+/* Header */
+
+header {
+    background: #fffaf5;
+    box-shadow: 0 .5rem 1rem rgba(61, 53, 50, .10);
+}
+
+.logo {
+    color: #3d3532;
+}
+
+.navbar a {
+    color: #8b817c;
+}
+
+.navbar a:hover {
+    color: #b78b7a;
+}
+
+.icons a {
+    color: #3d3532;
+}
+
+.icons a:hover {
+    color: #b78b7a;
+}
+
+
+/* Home */
+
+.content h4 {
+    color: #3d3532;
+}
+
+.content p {
+    color: rgba(61, 53, 50, .72);
+}
+
+.btn {
+    background: #f3e5d0;
+    color: #3d3532;
+}
+
+.btn:hover {
+    background: #b78b7a;
+    color: #fffaf5;
+}
+
+
+/* Headings */
+
+.heading {
+    background: #f7eee5;
+    color: #3d3532;
+}
+
+.heading span {
+    color: #b78b7a;
+}
+
+
+/* About */
+
+.about {
+    background: #fffaf5;
+}
+
+.about .row .video-container {
+    box-shadow: 0 .5rem 1rem rgba(61, 53, 50, .10);
+}
+
+.about .row .video-container h3 {
+    color: #3d3532;
+    background: #fffaf5;
+}
+
+.about .row .contact h3 {
+    color: #3d3532;
+}
+
+.about .row .contact p {
+    color: #8b817c;
+}
+
+.about .row .contact .btn {
+    background: #f3e5d0;
+    color: #3d3532;
+}
+
+.about .row .contact .btn:hover {
+    background: #b78b7a;
+    color: #fffaf5;
+}
+
+
+/* Products */
+
+.products {
+    background: #fffaf5;
+}
+
+.products .heading {
+    color: #3d3532;
+}
+
+.products .heading span {
+    color: #b78b7a;
+}
+
+.products .box-cotainer .box {
+    background: #fff;
+    box-shadow: 0 .5rem 1rem rgba(61, 53, 50, .10);
+}
+
+.products .box-cotainer .box .discount {
+    color: #a65d4f;
+    background: rgba(183, 139, 122, .12);
+}
+
+.products .box-cotainer .box .content h3 {
+    color: #3d3532;
+}
+
+.products .box-cotainer .box .content .price {
+    color: #b78b7a;
+}
+
+.products .box-cotainer .box .content .price span {
+    color: #8b817c;
+}
+
+.products .box-cotainer .box .image .icons a {
+    color: #f7eee5;
+    background: #3d3532;
+}
+
+.products .box-cotainer .box .image .icons a:hover {
+    background: #b78b7a;
+}
+
+
+/* Review */
+
+.review {
+    background: #fffaf5;
+}
+
+.review .heading {
+    background: #f7eee5;
+    color: #3d3532;
+}
+
+.review .heading span {
+    color: #b78b7a;
+}
+
+.review .box-conta .box {
+    background: #fff;
+    border-color: #eaded5;
+    box-shadow: 0 .5rem 1.5rem rgba(61, 53, 50, .08);
+}
+
+.review .box-conta .box p {
+    color: #8b817c;
+}
+
+.review .box-conta .box .stars i {
+    color: #c9a45c;
+}
+
+.review .box-conta .box .user-info h3 {
+    color: #3d3532;
+}
+
+.review .box-conta .box .user-info span {
+    color: #9b918c;
+}
+
+.review .box-conta .box .fa-quote-right {
+    color: #f3e5d0;
+}
+
+
+/* Contact */
+
+.contact-section {
+    background: #fffaf5;
+}
+
+.contact-section .heading {
+    background: #f7eee5;
+    color: #3d3532;
+}
+
+.contact-section .heading span {
+    color: #b78b7a;
+}
+
+.contact-info {
+    background: #f3e5d0;
+}
+
+.contact-info h3 {
+    color: #3d3532;
+}
+
+.contact-info > p {
+    color: #776d68;
+}
+
+.info-item i {
+    color: #b78b7a;
+    background: #fffaf5;
+}
+
+.info-item h4 {
+    color: #3d3532;
+}
+
+.info-item p {
+    color: #8b817c;
+}
+
+.contact-form {
+    background: #fff;
+    box-shadow: 0 .5rem 1rem rgba(61, 53, 50, .10);
+}
+
+.contact-form .box {
+    border-color: #e6d9d0;
+    color: #3d3532;
+    background: #fffaf5;
+}
+
+.contact-form .box:focus {
+    border-color: #b78b7a;
+    background: #fff;
+}
+
+.contact-form .btn {
+    background: #f3e5d0;
+    color: #3d3532;
+}
+
+.contact-form .btn:hover {
+    background: #b78b7a;
+    color: #fffaf5;
+}
